@@ -3,7 +3,7 @@ import HeroSection from '../Components/UI/HeroSection';
 import Product1 from "../assets/Products/Product1.png";
 import Product2 from "../assets/Products/Product2.png";
 import Product3 from "../assets/Products/Product3.png";
-import Product4 from "../assets/Products/Product4.jpeg";
+import Product4 from "../assets/Products/product4.jpeg";
 import SnowfallText from '../Components/SnowfallText';
 import FeaturedProductCarousel from '../Components/UI/FeaturedProductCarousel';
 import WhyChooseUs from "../Components/UI/WhyChooseUs";
